@@ -20,10 +20,14 @@
 - 独立负责账号定位、选题、脚本、视频制作与发布
 - 用代码驱动制作视频，AI 生成素材作为补充
 
+Stack: HTML, SVG, AI 素材
+
 ### Confettia：Discord AI 机器人 (个人项目)
 
 - 开发并部署私有 Discord AI 助手，包含对话记忆与知识库检索
 - 熟悉 Discord 的服务器、权限与机器人交互方式，理解 LLM 产品的能力与限制
+
+Stack: Python, Discord, LLM
 
 ## 技能
 

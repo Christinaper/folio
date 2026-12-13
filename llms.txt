@@ -5,11 +5,11 @@
 ## Resumes
 
 - [Python Full-stack (English)](https://christinaper.github.io/folio/resume-fullstack.en.md): Python Full-stack Developer
-- [Python Full-stack (中文)](https://christinaper.github.io/folio/resume-fullstack.zh.md): Python 全栈开发
+- [Python 全栈 (中文)](https://christinaper.github.io/folio/resume-fullstack.zh.md): Python 全栈开发
 - [AI Agent (English)](https://christinaper.github.io/folio/resume-agent.en.md): AI Agent Engineer (Python)
 - [AI Agent (中文)](https://christinaper.github.io/folio/resume-agent.zh.md): AI Agent 开发（Python）
-- [Content / Social media (English)](https://christinaper.github.io/folio/resume-content.en.md): Content Marketing (AI going global) / Overseas Social Media
-- [Content / Social media (中文)](https://christinaper.github.io/folio/resume-content.zh.md): 内容营销专员（AI 出海方向）/ 海外社媒运营
+- [Content (English)](https://christinaper.github.io/folio/resume-content.en.md): Content Marketing (AI going global) / Overseas Social Media
+- [内容运营 (中文)](https://christinaper.github.io/folio/resume-content.zh.md): 内容营销专员（AI 出海方向）/ 海外社媒运营
 
 ## Portfolio
 

@@ -22,6 +22,8 @@ Front-end background. I now build the back end in Python and the front end in Re
 - Back end: FastAPI + Pydantic + sqlite3 with 10 pytest cases covering validation, idempotent writes and data surviving a restart
 - Reproduced and documented a "schema changed but old database not migrated" failure: a leaked connection locked the database, then factored out one place for connections and transactions
 
+Stack: React 19, TypeScript, MDX, Vite, FastAPI, SQLite, pytest
+
 ### harness-lab: an agent harness (Personal project)
 
 - Implemented the tool-calling loop: the model proposes a call, code executes it, the result returns as an observation
@@ -29,10 +31,14 @@ Front-end background. I now build the back end in Python and the front end in Re
 - Tool errors and malformed arguments become observations instead of crashing the loop; timeouts kill the whole process group
 - Long output is truncated head-and-tail; usage is counted per turn; commands run in a bubblewrap sandbox that refuses to start if its self-check fails
 
+Stack: Python, DeepSeek API, bubblewrap, JSONL
+
 ### Confettia: a Discord AI bot (Personal project)
 
 - Built and deployed a private Discord AI assistant with conversation memory and knowledge-base retrieval
 - Familiar with Discord servers, permissions and bot interaction; understand what LLM products can and cannot do
+
+Stack: Python, Discord, LLM
 
 ## Skills
 

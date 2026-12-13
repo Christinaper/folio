@@ -23,16 +23,22 @@
 - 工具出错或参数不合法时转成观察返回给模型，不让循环崩掉；超时按进程组整体终止
 - 输出超长时保留头尾截断；统计每轮用量；命令放进 bubblewrap 沙箱，沙箱自检失败就拒绝运行
 
+Stack: Python, DeepSeek API, bubblewrap, JSONL
+
 ### Confettia：Discord AI 机器人 (个人项目)
 
 - 开发并部署私有 Discord AI 助手，包含对话记忆与知识库检索
 - 熟悉 Discord 的服务器、权限与机器人交互方式，理解 LLM 产品的能力与限制
+
+Stack: Python, Discord, LLM
 
 ### Engineering Notes：个人工程手册 (个人项目)
 
 - 前端：React + TypeScript + MDX，内容用 frontmatter 管理，时序图可以点到对应代码行
 - 后端：FastAPI + Pydantic + sqlite3，接口有 10 个 pytest 用例，覆盖校验、幂等写入和重启后数据仍在
 - 复现并记录了一次“改字段后旧库不迁移”的故障：连接泄漏导致数据库被锁，之后抽出统一的连接和事务管理
+
+Stack: React 19, TypeScript, MDX, Vite, FastAPI, SQLite, pytest
 
 ## 技能
 

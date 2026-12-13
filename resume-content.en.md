@@ -20,10 +20,14 @@ Heavy overseas-social-media user with a developer background who makes short vid
 - Own account positioning, topics, scripts, video production and publishing
 - Produce videos with code, supplemented by AI-generated assets
 
+Stack: HTML, SVG, AI 素材
+
 ### Confettia: a Discord AI bot (Personal project)
 
 - Built and deployed a private Discord AI assistant with conversation memory and knowledge-base retrieval
 - Familiar with Discord servers, permissions and bot interaction; understand what LLM products can and cannot do
+
+Stack: Python, Discord, LLM
 
 ## Skills
 
