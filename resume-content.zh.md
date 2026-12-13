@@ -33,7 +33,7 @@ Stack: Python, Discord, LLM
 
 - **语言:** 中文（母语）；可阅读英文社区与技术文档、撰写社媒文案
 - **内容制作:** 短视频脚本、代码驱动视频
-- **AI 与技术:** LLM 应用、AI 编程工具、Python（基础）、前端（HTML / CSS / JavaScript）
+- **AI 与技术:** LLM 应用、AI 编程工具、Python、JavaScript
 
 ## 工作经历
 

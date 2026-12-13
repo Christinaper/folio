@@ -33,7 +33,7 @@ Stack: Python, Discord, LLM
 
 - **Languages:** Chinese (native); read English communities and technical docs, write social copy
 - **Content:** Short-video scripts, code-driven video
-- **AI & tech:** LLM applications, AI coding tools, Python (basic), front end (HTML / CSS / JavaScript)
+- **AI & tech:** LLM applications, AI coding tools, Python, front end
 
 ## Experience
 
