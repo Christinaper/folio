@@ -46,18 +46,6 @@ Stack: Python, Discord, LLM
 - **Frontend:** TypeScript, React, HTML / CSS / JavaScript
 - **Tools:** Linux / WSL2, Git / GitHub, AI coding tools
 
-## Experience
-
-### Example Technology · Front-end Developer (2023.09 - 2024.09)
-
-- Developed product interfaces and interactive components with React, integrating APIs and implementing business features.
-
-### Part-time Content Project · WeChat Channels Content Operations Assistant (待补充)
-
-- Published short-form videos for a teacher-led personal brand account on WeChat Channels.
-- Supported the publishing and distribution of AIGC and code-driven video content.
-- Executed livestream promotion according to predefined plans to support paid traffic acquisition.
-
 ## Education
 
 **Example University** · Communications Engineering · B.Eng. (2019.09 - 2023.06)
