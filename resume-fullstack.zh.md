@@ -46,6 +46,12 @@ Stack: Python, Discord, LLM
 - **前端:** TypeScript、React、HTML / CSS / JavaScript
 - **工具:** Linux / WSL2、Git / GitHub、AI 编程工具
 
+## 工作经历
+
+### 示例科技有限公司 · 前端开发 (2023.09 - 2024.09)
+
+- 使用 React 开发产品页面与交互组件，完成 API 对接及业务功能实现。
+
 ## 教育背景
 
 **示例大学** · 通信工程 · 本科 (2019.09 - 2023.06)

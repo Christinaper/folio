@@ -46,6 +46,12 @@ Stack: Python, Discord, LLM
 - **Frontend:** TypeScript, React, HTML / CSS / JavaScript
 - **Tools:** Linux / WSL2, Git / GitHub, AI coding tools
 
+## Experience
+
+### Example Technology · Front-end Developer (2023.09 - 2024.09)
+
+- Developed product interfaces and interactive components with React, integrating APIs and implementing business features.
+
 ## Education
 
 **Example University** · Communications Engineering · B.Eng. (2019.09 - 2023.06)
