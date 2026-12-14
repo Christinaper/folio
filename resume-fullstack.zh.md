@@ -8,7 +8,7 @@
 
 ## 个人概述
 
-前端开发背景，现在用 Python 做后端，用 React + TypeScript 做前端，一个人把接口、数据和页面做通。
+具备 Web 应用开发与独立项目交付经验，拥有 React、JavaScript、TypeScript 前端开发背景，同时具备 Python 应用开发、数据库存储、API 集成和 Linux 部署实践。能够理解业务需求并将其转化为可运行的软件功能，具备跨前后端协作和独立排查问题的能力。
 
 - 用 FastAPI + sqlite3 写接口，配 10 个 pytest 用例，覆盖校验、幂等写入和重启后数据仍在
 - 遇到问题先复现再改：复现并记录了一次改字段后旧库不迁移、连接泄漏锁死数据库的故障
@@ -43,8 +43,8 @@ Stack: Python, Discord, LLM
 ## 技能
 
 - **后端:** Python、FastAPI、Pydantic、sqlite3、pytest
-- **前端:** TypeScript、React、HTML / CSS / JavaScript
-- **工具:** Linux / WSL2、Git / GitHub、AI 编程工具
+- **前端:** React、JavaScript、TypeScript、Vue、TailwindCSS
+- **:** Linux、WSL2、systemd、Git
 
 ## 工作经历
 

@@ -8,7 +8,7 @@ Beijing · 000-000-0000 · demo@example.com · Available: Within one week
 
 ## Summary
 
-Front-end background. I now build the back end in Python and the front end in React + TypeScript, and take a feature from API to data to page on my own.
+
 
 - Write APIs with FastAPI + sqlite3, backed by 10 pytest cases covering validation, idempotent writes and data surviving a restart
 - Reproduce before fixing: documented a failure where a schema change left the old database unmigrated and a leaked connection locked it
@@ -43,8 +43,8 @@ Stack: Python, Discord, LLM
 ## Skills
 
 - **Backend:** Python, FastAPI, Pydantic, sqlite3, pytest
-- **Frontend:** TypeScript, React, HTML / CSS / JavaScript
-- **Tools:** Linux / WSL2, Git / GitHub, AI coding tools
+- **Frontend:** React / JavaScript / TypeScript / Vue / TailwindCSS
+- **Runtime & Deployment:** Linux / WSL2 / systemd / Git
 
 ## Experience
 
