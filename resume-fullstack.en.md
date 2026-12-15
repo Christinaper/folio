@@ -52,6 +52,10 @@ Stack: Python, Discord, LLM
 
 - Developed product interfaces and interactive components with React, integrating APIs and implementing business features.
 
+### Galavani Capital · Python Developer (2024.08 - 2025.06)
+
+- test
+
 ## Education
 
 **Example University** · Communications Engineering · B.Eng. (2019.09 - 2023.06)

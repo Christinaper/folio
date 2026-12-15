@@ -52,6 +52,15 @@ Stack: React 19, TypeScript, MDX, Vite, FastAPI, SQLite, pytest
 
 - 使用 React 开发产品页面与交互组件，完成 API 对接及业务功能实现。
 
+### Galavani Capital · Python (2024.08 - 2025.06)
+
+- 使用 Python、FastAPI 开发业务服务，按照分层架构组织 API 路由、业务逻辑及数据访问代码，提升模块可维护性。
+- 基于 PostgreSQL 和 SQLAlchemy 实现数据模型、关联查询及事务处理，优化常用业务查询。
+- 使用 Redis 缓存高频访问数据，减少数据库重复查询，改善接口响应性能。
+- 使用 Celery 实现异步任务处理，将耗时操作从 HTTP 请求中分离，支持任务调度及失败重试。
+- 使用 Docker 容器化应用，通过 Linux 环境部署和日志排查维护服务运行。
+- 使用 Pytest、HTTPX 编写接口测试，覆盖核心业务逻辑、请求校验及异常场景。
+
 ### 兼职项目 / 内容团队 · 视频号内容运营协助 (待补充)
 
 - 负责教师个人 IP 视频号的短视频内容发布，配合账号运营安排完成内容分发。

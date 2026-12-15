@@ -36,6 +36,10 @@ Stack: Python, Discord, LLM
 
 - Developed product interfaces and interactive components with React, integrating APIs and implementing business features.
 
+### Galavani Capital · Python Developer (2024.08 - 2025.06)
+
+- test
+
 ### Part-time Content Project · WeChat Channels Content Operations Assistant (待补充)
 
 - Published short-form videos for a teacher-led personal brand account on WeChat Channels.
