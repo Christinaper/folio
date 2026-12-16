@@ -4,7 +4,7 @@ Four personal projects. Each lists only what I did and what can be checked.
 
 ## harness-lab: an agent harness (Personal project)
 
-A command-line agent harness written from scratch, about 350 lines of Python. The point is not calling the model but everything around it: what it is allowed to do, what happens on failure, and whether its actions can be audited.
+
 
 - Implemented the tool-calling loop: the model proposes a call, code executes it, the result returns as an observation
 - Permission checks live in code, not in the prompt; every action is written to a JSONL log before it runs

@@ -48,7 +48,7 @@ Stack: React 19, TypeScript, MDX, Vite, FastAPI, SQLite, pytest
 
 ## Experience
 
-### Example Technology · Front-end Developer (2023.09 - 2024.09)
+### Example Technology · Front-end Developer (2023.09 - 2024.08)
 
 - Developed product interfaces and interactive components with React, integrating APIs and implementing business features.
 
